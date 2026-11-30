@@ -8358,7 +8358,7 @@
   "rarity": "rare",
   "artist": "Grafit Studio/Quy Ho",
   "maxCopies": null,
-  "banned": false,
+  "banned": true,
   "codes": [
    "OGS-026"
   ],
